@@ -4,13 +4,19 @@ A hands-on home lab documenting how I harden a Raspberry Pi 5 (Raspberry Pi OS, 
 
 Guides
 #	Guide	Status
-01	Pi hardening: SSH keys, fail2ban, UFW, auto-updates	🚧 In progress
-What's covered so far
-Lynis baseline audit
+01	Pi hardening: SSH keys, fail2ban, UFW, auto-updates	✅ Done
+Results
+
+Lynis hardening index: 58 → 64
+
+What's covered
+Lynis baseline audit and re-run
 Key-only SSH, root login disabled
 fail2ban for SSH brute-force protection
 UFW firewall (default deny incoming)
+Automatic security updates (unattended-upgrades)
 Planned
+Work through the remaining Lynis suggestions
 WireGuard VPN
 Restrict SSH to LAN/VPN only
 Notes
