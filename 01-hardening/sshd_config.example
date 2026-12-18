@@ -1,0 +1,7 @@
+# Copy relevant lines into /etc/ssh/sshd_config.d/hardening.conf
+PermitRootLogin no
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PubkeyAuthentication yes
+MaxAuthTries 3
+AllowUsers <your-user>

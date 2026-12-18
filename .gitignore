@@ -1,0 +1,35 @@
+# Secrets: never commit these
+.env
+*.env
+!.env.example
+*.key
+*.pem
+*.crt
+id_rsa*
+id_ed25519*
+*_private*
+
+# WireGuard configs and keys
+*.conf
+!**/templates/*.conf.example
+wg*/
+00-wireguard/config/
+privatekey
+publickey
+presharedkey
+peer_*/
+
+# Service data volumes (logs, databases, captures)
+**/data/
+**/config/
+**/logs/
+*.log
+*.pcap
+*.db
+*.sqlite
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
