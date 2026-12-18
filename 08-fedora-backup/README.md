@@ -16,8 +16,8 @@ Fedora PC ──SSH (LAN or WireGuard)──> Pi 5 ── /srv/backup (USB drive
 - [x] 1. Prepare the USB drive on the Pi
 - [x] 2. Create a locked-down `borg` user on the Pi
 - [x] 3. Install Pika Backup on Fedora and connect it to the Pi
-- [ ] 4. First backup, then schedule and pruning
-- [ ] 5. Test a restore (a backup isn't real until you've restored from it)
+- [x] 4. First backup, then schedule and pruning
+- [x] 5. Test a restore (a backup isn't real until you've restored from it)
 - [ ] 6. Turn on Snapper snapshots on Fedora (local rollback)
 - [ ] 7. Optional: append-only mode, ntfy alert if backups stop
 

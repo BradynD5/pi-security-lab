@@ -1,0 +1,25 @@
+# WireGuard VPN server. The ONLY port exposed to the internet.
+# Router: forward UDP 51820 to the Pi. Use DuckDNS (or similar) for SERVERURL.
+services:
+  wireguard:
+    image: lscr.io/linuxserver/wireguard:latest
+    container_name: wireguard
+    cap_add:
+      - NET_ADMIN
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=${TZ}
+      - SERVERURL=${SERVERURL}
+      - SERVERPORT=51820
+      - PEERS=${PEERS}
+      - PEERDNS=${PEERDNS}
+      - INTERNAL_SUBNET=10.13.13.0
+      - ALLOWEDIPS=0.0.0.0/0
+    volumes:
+      - ./config:/config          # holds keys and peer configs: git-ignored
+    ports:
+      - 51820:51820/udp
+    sysctls:
+      - net.ipv4.conf.all.src_valid_mark=1
+    restart: unless-stopped
